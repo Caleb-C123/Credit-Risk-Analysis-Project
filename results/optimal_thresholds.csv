@@ -1,4 +1,4 @@
 Model,Threshold
-Logistic Regression,0.12853228779531053
+Logistic Regression,0.12853228779416537
 Random Forest,0.21330462939062855
 XGBoost,0.19492386281490326
