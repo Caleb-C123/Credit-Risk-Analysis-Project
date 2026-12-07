@@ -264,10 +264,10 @@ overview = html.Div([
     html.Div([html.H2("Do credit risk models treat every borrower fairly?"),
               html.P("Lenders use models to predict who will fall seriously behind on payments. A model can "
                      "look accurate on average while misjudging risk for some groups. We ask whether models "
-                     "trained on 150,000 borrowers predict serious delinquency equally well across income "
+                     "trained on 149,999 borrowers predict serious delinquency equally well across income "
                      "groups, and whether they over- or underestimate risk for lower-income borrowers.")],
              className="panel hero"),
-    html.Div([kpi(f"{RAW_N:,}", "borrowers in the Give Me Some Credit dataset"),
+    html.Div([kpi(f"{len(clean):,}", "borrowers after cleaning (one record with age 0 removed)"),
               kpi(f"{OVERALL_RATE:.1%}", "had a serious delinquency within two years"),
               kpi(f"{q1['Rate']:.1%} vs {q4['Rate']:.1%}", "default rate, lowest vs highest income (all borrowers)", True),
               kpi(f"{q1['OR']:.1f}×", "odds of default, lowest vs highest income (all borrowers)", True)], className="kpi-row"),
